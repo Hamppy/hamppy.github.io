@@ -66,6 +66,11 @@
     "altText":"Obsidian"
     },
     {
+    "link":"https://ubuntu.com/",
+    "icon":"/assets/images/tools/ubuntu.svg",
+    "altText":"Linux Ubuntu"
+    },
+    {
     "link":"https://code.visualstudio.com/",
     "icon":"/assets/images/tools/visual-studio-code.svg",
     "altText":"Visual Studio Code"
