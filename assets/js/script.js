@@ -1,3 +1,44 @@
+const heroCode = document.querySelector('.hero-code-animation');
+if (heroCode && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const heroCodeText = heroCode.querySelector('.hero-code-text');
+  const codeItems = ['(.fig)', '(.html)', '(.css)', '(.js)', '(.json)', '(.yaml)'];
+  let itemIndex = 0;
+
+  heroCodeText.textContent = '';
+  heroCode.classList.add('is-typing');
+
+  const typeItem = () => {
+    const item = codeItems[itemIndex];
+    let characterIndex = 0;
+
+    const typeNextCharacter = () => {
+      characterIndex += 1;
+      heroCodeText.textContent = item.slice(0, characterIndex);
+
+      if (characterIndex < item.length) {
+        window.setTimeout(typeNextCharacter, 180);
+      } else {
+        window.setTimeout(backspaceItem, 1500);
+      }
+    }
+
+    typeNextCharacter();
+  };
+
+  const backspaceItem = () => {
+    heroCodeText.textContent = heroCodeText.textContent.slice(0, -1);
+
+    if (heroCodeText.textContent.length > 0) {
+      window.setTimeout(backspaceItem, 100);
+    } else {
+      itemIndex = (itemIndex + 1) % codeItems.length;
+      window.setTimeout(typeItem, 1500);
+    }
+  };
+
+  window.setTimeout(typeItem, 1500);
+}
+
 $(document).ready(function() {
   "use strict";
   // Scroll to top

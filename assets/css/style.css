@@ -1,9 +1,11 @@
 @import url("https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap");
 @import url("https://fonts.googleapis.com/css2?family=Tiny5&display=swap");
 @import url('https://fonts.googleapis.com/css2?family=Doto:wght@500&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap");
 
 /* Light defaults */
 [data-theme="light"] {
+  color-scheme: only light;
   --background: #FFFFFF;
   --body: #00113E;
   --border: #FFFFFF;
@@ -27,6 +29,7 @@
 
 /* Dark overrides */
 [data-theme="dark"] {
+  color-scheme: only dark;
   --background: #151A28;
   --body: #151A28;
   --border: #304C6F;
@@ -592,7 +595,33 @@ textarea.form-control {
 .site-hero-content h1 {
   color: #FFFFFF;
   font-size: clamp(2rem, 10cqh, 5rem);
+  margin: 0 auto;
+  max-width: 580px;
   margin-bottom: 6cqh;
+}
+
+.hero-code-cursor {
+  display: none;
+}
+.hero-code-animation {
+  font-family: "JetBrains Mono", monospace;
+  font-weight: 400;
+  font-size: clamp(1.5rem, 8cqh, 3rem);
+  color: #70D9D0;
+}
+.hero-code-animation.is-typing .hero-code-cursor {
+  display: inline-block;
+  width: 0.45em;
+  height: 0.08em;
+  margin-left: 0.05em;
+  background: currentColor;
+  vertical-align: baseline;
+  animation: hero-cursor-blink 0.8s steps(2, start) infinite;
+}
+@keyframes hero-cursor-blink {
+  to {
+    visibility: hidden;
+  }
 }
 
 .site-hero-content-buttons {
