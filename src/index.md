@@ -1,7 +1,7 @@
 ---
 layout: "layouts/homepage.njk"
 hero:
-  subTitle: "TRANSVERSING BETWEEN DESIGN & ENGINEERING"
+  subTitle: "OPERATING BETWEEN DESIGN & ENGINEERING"
   title:
     firstPara: "Seasoned creative with keen enthusiasm"
     secondPara: "for building UX/CX with "
