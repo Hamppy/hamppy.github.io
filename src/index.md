@@ -1,10 +1,10 @@
 ---
 layout: "layouts/homepage.njk"
 hero:
-  subTitle: "LEARNING TO DEVELOP — WORKING TO DELIVER"
+  subTitle: "TRANSVERSING BETWEEN DESIGN & ENGINEERING"
   title:
-    firstPara: "Seasoned creative with"
-    secondPara: "keen enthusiasm for </>"
+    firstPara: "Seasoned creative with keen enthusiasm"
+    secondPara: "for building UX/CX with "
   seeWorkBtn:
     text: "See My Works"
     link: "projects"

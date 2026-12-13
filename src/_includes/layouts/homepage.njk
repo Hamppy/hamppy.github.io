@@ -12,9 +12,7 @@
             <div class="site-hero-content text-center">
               <p class="catchphrase">{{hero.subTitle}}</p>
               <h1>
-                {{hero.title.firstPara}}
-                <br>
-                {{hero.title.secondPara}}
+                <span class="hero-title-text">{{hero.title.firstPara}} {{hero.title.secondPara | replace("</>", "")}}<span class="hero-code-animation" aria-hidden="true"><span class="hero-code-text">&lt;/&gt;</span><span class="hero-code-cursor"></span></span><span class="sr-only">&lt;/&gt;</span></span>
               </h1>
               <ul class="site-hero-content-buttons">
                 <li>
