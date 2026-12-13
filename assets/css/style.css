@@ -368,12 +368,17 @@ hr {
 }
 
 .btn-secondary {
-  background: none;
+  background: transparent;
   border: 2px solid var(--white);
   border-radius: 38px;
 }
 .btn-secondary:hover {
   background: #FFFFFF;
+  border: 2px solid var(--white);
+  color: var(--brand);
+}
+.btn-secondary:active {
+  background-color: #FFFFFF !important;
   border: 2px solid var(--white);
   color: var(--brand);
 }
